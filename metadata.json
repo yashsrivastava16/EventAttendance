@@ -1,0 +1,6 @@
+{
+  "name": "Event Attendance System",
+  "description": "A fast, web-based attendance management system designed for event organizers and door staff to efficiently track, manage, and report on attendee check-ins in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
